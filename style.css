@@ -1,0 +1,117 @@
+/* Page */
+body{
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  background:#1e1e2e;
+  color:#fff;
+  text-align:center;
+  margin:0;
+  padding:20px;
+}
+
+h1{
+  margin:10px 0 20px;
+  color:#fffc36;
+}
+
+/* Controls row */
+.controls{
+  margin-bottom:15px;
+}
+
+button, select, input{
+  padding:10px 14px;
+  margin:6px;
+  border:none;
+  border-radius:8px;
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  cursor:pointer;
+}
+
+button{
+  background:#cbc0d3;
+  color:#111;
+  transition:background .25s;
+}
+button:hover{ background:#a690b7; }
+
+input{
+  min-width:280px;
+  background:#101323;
+  color:#eaeaea;
+  border:1px solid #333;
+}
+
+select{
+  background:#cbc0d3;
+  color:#111;
+  transition:background .25s;
+  border: none;
+}
+select:hover{ background:#a690b7; }
+
+/* Legend & stats */
+.stats{
+  margin:8px 0 6px;
+  font-size:18px;
+}
+.legend{
+  display:flex;
+  justify-content:center;
+  gap:22px;
+  margin-bottom:12px;
+  font-size:14px;
+}
+.legend-box{
+  display:inline-block;
+  width:16px;
+  height:16px;
+  margin-right:6px;
+  border-radius:3px;
+  vertical-align:-3px;
+}
+.legend-box.red{ background:red; }
+.legend-box.blue{ background:blue; }
+
+/* Bars container (the box) */
+.container{
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:3px;
+  height:420px;
+  width:90%;
+  max-width:1100px;
+  margin:18px auto 0;
+  border:2px solid #444;
+  background:#2a2a40;
+  border-radius:10px;
+  padding:12px 10px;
+  box-sizing:border-box;
+  overflow:hidden;
+}
+
+/* Bars */
+.bar{
+  width:20px;
+  background:#4ecdc4;        /* default (green-ish) */
+  border-radius:3px 3px 0 0;
+  transition:height .15s ease, background .15s ease;
+}
+
+/* Color states (use classes so inline defaults never override them) */
+.bar.comparing{ background:red !important; }   /* red = comparison */
+.bar.swapping{  background:blue !important; }  /* blue = swap */
+
+.signature{
+  margin-top:20px;
+  font-size:13px;
+  color:#8f9bb3;
+  opacity:0.8;
+}
+

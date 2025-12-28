@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Jacquarda+Bastarda+9+Charted&family=Press+Start+2P&family=Quantico&display=swap" rel="stylesheet">
+  <title>Sorting Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+  <h1>Sorting Algorithm Visualizer</h1>
+
+  <div class="controls">
+    <button onclick="generateArray()">Generate New Array</button>
+    <input id="customInput" type="text" placeholder="Enter comma-separated numbers" />
+    <button onclick="setCustomArray()">Set Custom Array</button>
+
+    <select id="algorithm">
+      <option value="bubble">Bubble Sort</option>
+      <option value="selection">Selection Sort</option>
+      <option value="insertion">Insertion Sort</option>
+      <option value="merge">Merge Sort</option>
+    </select>
+
+    <button onclick="startSort()">Start Sorting</button>
+    <button onclick="stopSort()">Stop</button>
+  </div>
+
+  <div class="stats">
+    <p>Comparisons: <span id="comparisons">0</span></p>
+    <p>Swaps: <span id="swaps">0</span></p>
+  </div>
+
+  <div class="legend">
+    <p><span class="legend-box red"></span> Red = Comparison</p>
+    <p><span class="legend-box blue"></span> Blue = Swap</p>
+  </div>
+
+  <!-- Keep the “bars inside a box” look -->
+  <div class="container" id="bars"></div>
+  <script src="script.js"></script>
+  <br>
+  <br>
+  <footer class="signature">
+    <span>© Adarsh | Sorting Visualizer</span>
+  </footer>
+</body>
+</html>
